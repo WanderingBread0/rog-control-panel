@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ROG Control Panel
+Comment=Power profile, fan, and GPU control for ASUS ROG laptops
+Exec=rog-control-panel
+Icon=rog-control-panel
+Terminal=false
+Type=Application
+Categories=System;Settings;HardwareSettings;
+Keywords=power;fan;gpu;asus;rog;battery;profile;

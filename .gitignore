@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.spec
+build/
+dist/
+AppDir/
+appimagetool-x86_64.AppImage
+*.AppImage
